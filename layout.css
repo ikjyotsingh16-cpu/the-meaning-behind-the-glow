@@ -1,0 +1,22 @@
+h1{color:darkblue;font-size:48;text-align:center;}
+p{color:red;font-size:24px;}
+#para2{color:blue;text-align:center;}
+#table{border:1px solid blue;cellpadding:5px;cellspacing:5px;margin:auto;width:100%;text-align:center;border-collapse:collapse;}
+#bold1{color:black;font-size:24px;}
+#para3{color:blue;font-size:32px;}
+#para4{color:darkblue;font-size:24px;}
+#bold2{color:navyblue;font-size:24px;}
+#para5{color:navy blue;font-size:24px;text-align:left;}
+#para6{color:Green;font-size:24px;}
+#text{color:red; font-size:32px;}
+#decorate:hover{color:blue;font-size:24px;background-color:yellow;padding:10px;cursor:pointer;}
+#toy{color:green;font-size:24px;}
+#head{color:red;text-align:left;font-size:24px;}
+#list{color:Green;text-align:center;font-size:32px;}
+#ollist{text-align:center;color:red;font-size:24px;list-style-position:inside;}
+html{background-color: blanchedalmond;}
+th{color:blue;}
+td{color:green;}
+#table tbody tr:hover{background-color:yellow;cursor:ponter;background-image:url("diwali.jpeg");}
+#table tbody td:hover{background-color:yellow;cursor:ponter;}
+
